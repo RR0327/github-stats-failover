@@ -29,65 +29,65 @@
   </style>
   <text x="24" y="38" class="title">Most Used Languages</text>
   <text x="24" y="59" class="label">
-    @RR0327 · 42 repositories scanned
+    @RR0327 · 50 repositories scanned
   </text>
 
 
   <text x="24" y="78" class="label">Python</text>
   <rect x="170" y="67" width="250" height="9"
         rx="4.5" fill="#eaeef2"/>
-  <rect x="170" y="67" width="86.5" height="9"
+  <rect x="170" y="67" width="77.2" height="9"
         rx="4.5" fill="#0969da"/>
   <text x="470" y="78" text-anchor="end" class="label">
-    34.6%
+    30.9%
   </text>
 
   <text x="24" y="104" class="label">Jupyter Notebook</text>
   <rect x="170" y="93" width="250" height="9"
         rx="4.5" fill="#eaeef2"/>
-  <rect x="170" y="93" width="56.5" height="9"
+  <rect x="170" y="93" width="49.6" height="9"
         rx="4.5" fill="#0969da"/>
   <text x="470" y="104" text-anchor="end" class="label">
-    22.6%
+    19.8%
   </text>
 
   <text x="24" y="130" class="label">HTML</text>
   <rect x="170" y="119" width="250" height="9"
         rx="4.5" fill="#eaeef2"/>
-  <rect x="170" y="119" width="49.2" height="9"
+  <rect x="170" y="119" width="43.4" height="9"
         rx="4.5" fill="#0969da"/>
   <text x="470" y="130" text-anchor="end" class="label">
-    19.7%
+    17.4%
   </text>
 
-  <text x="24" y="156" class="label">JavaScript</text>
+  <text x="24" y="156" class="label">TeX</text>
   <rect x="170" y="145" width="250" height="9"
         rx="4.5" fill="#eaeef2"/>
-  <rect x="170" y="145" width="23.0" height="9"
+  <rect x="170" y="145" width="33.0" height="9"
         rx="4.5" fill="#0969da"/>
   <text x="470" y="156" text-anchor="end" class="label">
-    9.2%
+    13.2%
   </text>
 
-  <text x="24" y="182" class="label">TeX</text>
+  <text x="24" y="182" class="label">JavaScript</text>
   <rect x="170" y="171" width="250" height="9"
         rx="4.5" fill="#eaeef2"/>
-  <rect x="170" y="171" width="18.8" height="9"
+  <rect x="170" y="171" width="26.8" height="9"
         rx="4.5" fill="#0969da"/>
   <text x="470" y="182" text-anchor="end" class="label">
-    7.5%
+    10.7%
   </text>
 
-  <text x="24" y="208" class="label">CSS</text>
+  <text x="24" y="208" class="label">BibTeX Style</text>
   <rect x="170" y="197" width="250" height="9"
         rx="4.5" fill="#eaeef2"/>
-  <rect x="170" y="197" width="7.4" height="9"
+  <rect x="170" y="197" width="10.7" height="9"
         rx="4.5" fill="#0969da"/>
   <text x="470" y="208" text-anchor="end" class="label">
-    3.0%
+    4.3%
   </text>
 
   <text x="24" y="243" class="small">
-    Updated 2026-11-29 13:31 +06
+    Updated 2026-11-30 02:34 +06
   </text>
 </svg>
